@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>File Metadata Microservice</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; margin: 2rem; }
+    form { display: grid; gap: 1rem; max-width: 360px; }
+    input[type="file"] { padding: .25rem; }
+    button { padding: .5rem .75rem; cursor: pointer; }
+    pre { background: #f6f8fa; padding: 1rem; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>File Metadata Microservice</h1>
+  <form enctype="multipart/form-data" method="POST" action="/api/fileanalyse">
+    <input id="file" type="file" name="upfile" required />
+    <button type="submit">Enviar</button>
+  </form>
+  <p>Envía un archivo al endpoint <code>/api/fileanalyse</code>. La respuesta será JSON con nombre, tipo y tamaño.</p>
+</body>
+</html>
